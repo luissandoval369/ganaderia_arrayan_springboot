@@ -105,5 +105,4 @@ Se realizaron pruebas de los servicios REST utilizando Postman, verificando las 
 GitHub: https://github.com/luissandoval369/ganaderia_arrayan_springboot
 
 ## Autor
-
-Proyecto académico desarrollado para el programa de Análisis y Desarrollo de Software (ADSO) del SENA.
+Luis Sandoval
