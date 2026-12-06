@@ -1,0 +1,12 @@
+ENLACE DEL REPOSITORIO GITHUB
+
+Proyecto: Sistema de Gestión Ganadera – Ganadería Arrayán
+
+Repositorio:
+https://github.com/luissandoval369/ganaderia_arrayan_springboot
+
+Tecnología principal: Java 21 y Spring Boot 4.x
+
+Módulos desarrollados:
+- Gestión de Ganado.
+- Gestión de Vacunación.
